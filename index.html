@@ -3,224 +3,791 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aman Gupta | AI & ML Engineer</title>
-    <meta name="description" content="Portfolio of Aman Gupta, an AI, Machine Learning, and Data Science specialist.">
+    <title>Aman Gupta | AI &amp; Machine Learning Engineer</title>
+    <meta name="description" content="Portfolio of Aman Gupta — AI, Machine Learning, NLP, and MLOps Engineer building end-to-end intelligent systems and production-ready data pipelines.">
+    <meta name="theme-color" content="#060913">
+    <meta property="og:title" content="Aman Gupta | AI & Machine Learning Engineer">
+    <meta property="og:description" content="AI, Machine Learning, NLP, Deep Learning & MLOps portfolio showcasing 7+ end-to-end deployed projects.">
+    <meta property="og:type" content="website">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-    <nav id="navbar">
+    <!-- Ambient Background Effects -->
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="aurora aurora-1" aria-hidden="true"></div>
+    <div class="aurora aurora-2" aria-hidden="true"></div>
+    <div class="aurora aurora-3" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar" aria-label="Primary navigation">
         <div class="nav-content">
-            <div class="logo"></div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
+            <a href="#home" class="logo" aria-label="Aman Gupta Home">
+                <span class="logo-bracket">&lt;</span>AG<span class="logo-dot">.</span><span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
                 <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#credentials">Credentials</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
             </ul>
         </div>
     </nav>
 
     <main>
+        <!-- Hero Section -->
         <section id="home" class="hero section">
-            <div class="hero-content fade-in">
-                <h1 class="name">Aman Gupta</h1>
-                <h2 class="role">Aspiring AI & Machine Learning Engineer</h2>
-                <p class="summary">I build end-to-end machine learning pipelines and scalable data solutions. Passionate about natural language processing, deep learning, and turning complex data into actionable insights.</p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn primary-btn">View My Work</a>
-                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="status-pill reveal">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span>Open to AI / ML &amp; Data Science Roles</span>
+                    </div>
+
+                    <h1 class="hero-title reveal">
+                        Hi, I'm <span class="gradient-text">Aman Gupta</span>
+                    </h1>
+
+                    <h2 class="hero-role reveal">
+                        <span id="typedRole">AI &amp; Machine Learning Engineer</span><span class="cursor" aria-hidden="true">|</span>
+                    </h2>
+
+                    <p class="hero-summary reveal">
+                        I design and deploy end-to-end ML pipelines, NLP services, and deep learning applications — transforming raw data into scalable APIs and intuitive web experiences.
+                    </p>
+
+                    <div class="hero-actions reveal">
+                        <a href="#projects" class="btn primary-btn">
+                            <span>Explore Projects</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </a>
+                        <a href="#contact" class="btn secondary-btn">Get In Touch</a>
+                        <a href="https://github.com/amangupta-pixel" class="icon-btn" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" title="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                        </a>
+                        <a href="mailto:guptaaman89630@gmail.com" class="icon-btn" aria-label="Send Email" title="Email">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="avatar-stage">
+                        <div class="avatar-ring" aria-hidden="true"></div>
+                        <div class="avatar-frame">
+                            <img src="avatar.jpeg" alt="Aman Gupta" width="320" height="320">
+                        </div>
+
+                        <div class="floating-chip chip-top">
+                            <span class="chip-icon" aria-hidden="true">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                            </span>
+                            <span>MLOps &amp; FastAPI</span>
+                        </div>
+
+                        <div class="floating-chip chip-bottom-left">
+                            <span class="chip-dot-cyan" aria-hidden="true"></span>
+                            <span>B.Tech • 8.53 CGPA</span>
+                        </div>
+
+                        <div class="floating-chip chip-bottom-right">
+                            <span class="chip-icon chip-icon-emerald" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            </span>
+                            <span>Oracle SQL 95%</span>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <div class="hero-image fade-in">
-                <div class="image-wrapper">
-                    <img src="avatar.jpeg" alt="Aman Gupta">
+
+            <!-- Quick Impact Metrics -->
+            <div class="stats-bar reveal">
+                <div class="stat-item">
+                    <span class="stat-value" data-target="7" data-suffix="+">7+</span>
+                    <span class="stat-label">End-to-End AI/ML Projects</span>
+                </div>
+                <div class="stat-divider" aria-hidden="true"></div>
+                <div class="stat-item">
+                    <span class="stat-value" data-target="2" data-suffix="">2</span>
+                    <span class="stat-label">AI &amp; Data Science Internships</span>
+                </div>
+                <div class="stat-divider" aria-hidden="true"></div>
+                <div class="stat-item">
+                    <span class="stat-value">8.53</span>
+                    <span class="stat-label">B.Tech CGPA (MITS Gwalior)</span>
+                </div>
+                <div class="stat-divider" aria-hidden="true"></div>
+                <div class="stat-item">
+                    <span class="stat-value" data-target="50" data-suffix="+">50+</span>
+                    <span class="stat-label">LeetCode SQL Problems</span>
                 </div>
             </div>
         </section>
 
-        <section id="about" class="about section">
-            <h2 class="section-title fade-in">About Me</h2>
-            <div class="about-content fade-in">
-                <div class="about-text">
-                    <p>Hello! I'm Aman, an AI, Machine Learning, and Data Science enthusiast based in Satna, Madhya Pradesh. I enjoy solving complex problems using data and creating intelligent systems that can learn and predict outcomes.</p>
-                    <p>My focus is on building robust MLOps pipelines and deploying machine learning models into production environments using modern frameworks.</p>
-                    <p>Here are a few technologies and tools I've been working with:</p>
-                    <ul class="skills-list">
-                        <li>Python & Java</li>
-                        <li>TensorFlow & Keras</li>
-                        <li>PyTorch</li>
-                        <li>FastAPI & Streamlit</li>
-                        <li>AWS (EC2, S3) & MLFlow</li>
-                        <li>MongoDB & MySQL</li>
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="section-header reveal">
+                <span class="section-kicker">01 / ABOUT</span>
+                <h2 class="section-title">Building intelligence that ships.</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card glass-card spotlight-card reveal">
+                    <p>
+                        I'm <strong>Aman Gupta</strong>, an Electronics engineering graduate from <strong>MITS Gwalior</strong> (Class of 2025, 8.53 CGPA) based in <strong>Satna, Madhya Pradesh, India</strong>, specializing in Artificial Intelligence, Machine Learning, and Natural Language Processing.
+                    </p>
+                    <p>
+                        My work spans the complete ML lifecycle — from automated <strong>ETL ingestion with MongoDB</strong> and rich text representations (<strong>TF-IDF, Word2Vec, Deep Learning</strong>) to experiment tracking, model evaluation, and deploying production-ready APIs with <strong>FastAPI, Streamlit, and AWS</strong>.
+                    </p>
+                    <p>
+                        Whether architecting hybrid recommendation engines or shipping sentiment and spam classifiers with custom logging and batch endpoints, I care about writing reliable, reproducible code that solves real problems.
+                    </p>
+                    <div class="interests-row">
+                        <span class="interests-label">Beyond code:</span>
+                        <span class="mini-pill">Movies &amp; Storytelling</span>
+                        <span class="mini-pill">Self-Improvement</span>
+                    </div>
+                </div>
+
+                <div class="about-highlights reveal">
+                    <div class="highlight-card glass-card spotlight-card">
+                        <div class="highlight-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v6m0 6v6M4.22 4.22l4.24 4.24m7.08 7.08l4.24 4.24M1 12h6m6 0h6M4.22 19.78l4.24-4.24m7.08-7.08l4.24-4.24"/></svg>
+                        </div>
+                        <div>
+                            <h3>NLP &amp; Recommendation Systems</h3>
+                            <p>Hybrid filtering, semantic embeddings (Word2Vec), TF-IDF pipelines, and sequential RNN/ANN architectures.</p>
+                        </div>
+                    </div>
+
+                    <div class="highlight-card glass-card spotlight-card">
+                        <div class="highlight-icon icon-indigo" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <div>
+                            <h3>MLOps &amp; Production APIs</h3>
+                            <p>ETL pipelines, schema validation, MLflow, DagsHub, BentoML, and RESTful FastAPI services for real-time &amp; batch inference.</p>
+                        </div>
+                    </div>
+
+                    <div class="highlight-card glass-card spotlight-card">
+                        <div class="highlight-icon icon-emerald" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                        </div>
+                        <div>
+                            <h3>Cloud &amp; Data Engineering</h3>
+                            <p>AWS (EC2, S3, EBS), MongoDB, MySQL, and statistical analysis with IBM SPSS and SmartPLS.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="section-header reveal">
+                <span class="section-kicker">02 / TECH STACK</span>
+                <h2 class="section-title">Skills &amp; Technologies</h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card glass-card spotlight-card reveal">
+                    <div class="skill-card-head">
+                        <span class="skill-icon" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+                        </span>
+                        <h3>Languages &amp; Core</h3>
+                    </div>
+                    <div class="tag-group">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">DSA using Java</span>
+                        <span class="skill-tag">OOP</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card spotlight-card reveal">
+                    <div class="skill-card-head">
+                        <span class="skill-icon icon-indigo" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/><path d="M16 14a4 4 0 0 1 4 4v2H4v-2a4 4 0 0 1 4-4"/><circle cx="12" cy="14" r="2"/></svg>
+                        </span>
+                        <h3>ML, Deep Learning &amp; NLP</h3>
+                    </div>
+                    <div class="tag-group">
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">Keras</span>
+                        <span class="skill-tag">PyTorch</span>
+                        <span class="skill-tag">TensorBoard</span>
+                        <span class="skill-tag">NLTK</span>
+                        <span class="skill-tag">Gensim</span>
+                        <span class="skill-tag">Word2Vec</span>
+                        <span class="skill-tag">XGBoost</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card spotlight-card reveal">
+                    <div class="skill-card-head">
+                        <span class="skill-icon icon-emerald" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                        </span>
+                        <h3>Data &amp; Analytics</h3>
+                    </div>
+                    <div class="tag-group">
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">Matplotlib</span>
+                        <span class="skill-tag">Seaborn</span>
+                        <span class="skill-tag">IBM SPSS</span>
+                        <span class="skill-tag">SmartPLS</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card spotlight-card reveal">
+                    <div class="skill-card-head">
+                        <span class="skill-icon" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        </span>
+                        <h3>Frameworks &amp; APIs</h3>
+                    </div>
+                    <div class="tag-group">
+                        <span class="skill-tag">FastAPI</span>
+                        <span class="skill-tag">Flask</span>
+                        <span class="skill-tag">Streamlit</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">Jinja2</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card spotlight-card reveal">
+                    <div class="skill-card-head">
+                        <span class="skill-icon icon-indigo" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+                        </span>
+                        <h3>Cloud &amp; MLOps</h3>
+                    </div>
+                    <div class="tag-group">
+                        <span class="skill-tag">AWS EC2</span>
+                        <span class="skill-tag">AWS S3</span>
+                        <span class="skill-tag">AWS EBS</span>
+                        <span class="skill-tag">MLflow</span>
+                        <span class="skill-tag">DagsHub</span>
+                        <span class="skill-tag">BentoML</span>
+                        <span class="skill-tag">GitHub</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card spotlight-card reveal">
+                    <div class="skill-card-head">
+                        <span class="skill-icon icon-emerald" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                        </span>
+                        <h3>Databases &amp; Tools</h3>
+                    </div>
+                    <div class="tag-group">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Jupyter</span>
+                        <span class="skill-tag">Google Colab</span>
+                        <span class="skill-tag">MySQL Workbench</span>
+                        <span class="skill-tag">MongoDB Shell</span>
+                        <span class="skill-tag">MS Excel</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section">
+            <div class="section-header reveal">
+                <span class="section-kicker">03 / EXPERIENCE</span>
+                <h2 class="section-title">Work Experience</h2>
+            </div>
+
+            <div class="timeline">
+                <article class="timeline-item reveal">
+                    <div class="timeline-marker">
+                        <span class="timeline-dot timeline-dot-active"></span>
+                    </div>
+                    <div class="timeline-card glass-card spotlight-card">
+                        <div class="timeline-top">
+                            <div>
+                                <span class="role-badge">Latest Role</span>
+                                <h3>Artificial Intelligence Intern</h3>
+                                <p class="company">Infosys Springboard</p>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="date-pill">Oct 2026 – Dec 2026</span>
+                                <span class="location-pill">Remote</span>
+                            </div>
+                        </div>
+                        <ul class="timeline-bullets">
+                            <li>Developed an AI-powered <strong>TED Talks Recommendation System</strong> using Python, Machine Learning, and NLP to deliver personalized recommendations across 4,005 talks.</li>
+                            <li>Implemented <strong>Content-Based Filtering</strong> using TF-IDF and cosine similarity, alongside <strong>User-Based Collaborative Filtering</strong> using simulated user-item interactions.</li>
+                            <li>Built a <strong>Hybrid Recommendation System</strong> combining both approaches through Min-Max Normalization and weighted scoring; evaluated performance with <strong>Precision@5</strong> and <strong>Recall@5</strong>.</li>
+                            <li>Designed and deployed an interactive, responsive <strong>Streamlit web application</strong> publicly on Streamlit Community Cloud.</li>
+                        </ul>
+                        <div class="timeline-footer">
+                            <a href="https://ted-talks-personalized-recommender.streamlit.app/" class="inline-action-link" target="_blank" rel="noopener noreferrer">
+                                <span>Launch Live App</span>
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </a>
+                            <a href="https://github.com/amangupta-pixel/TED-TALK-RECOMMENDATION-SYSTEM/tree/Aman_Gupta" class="inline-action-link subtle" target="_blank" rel="noopener noreferrer">
+                                <span>View Repository</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <div class="timeline-marker">
+                        <span class="timeline-dot"></span>
+                    </div>
+                    <div class="timeline-card glass-card spotlight-card">
+                        <div class="timeline-top">
+                            <div>
+                                <h3>Artificial Intelligence, ML &amp; Data Science Intern</h3>
+                                <p class="company">Lord-Tech Datus Solutions Pvt. Ltd.</p>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="date-pill">Jan 2025 – May 2025</span>
+                                <span class="location-pill">Remote</span>
+                            </div>
+                        </div>
+                        <ul class="timeline-bullets">
+                            <li>Strengthened hands-on Python programming foundations tailored for AI, Machine Learning, and Data Science workflows.</li>
+                            <li>Analyzed diverse datasets using statistical software including <strong>IBM SPSS</strong> and <strong>SmartPLS</strong>.</li>
+                            <li>Built ML projects including <strong>House Price Prediction</strong>, <strong>Forest-Fire Prediction</strong>, <strong>Student Performance Indicator</strong>, and <strong>Network Security System</strong> using Kaggle and UCI datasets in VS Code.</li>
+                            <li>Deployed machine learning projects sequentially to <strong>GitHub repositories</strong> and <strong>AWS cloud infrastructure</strong>.</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="section-header reveal">
+                <span class="section-kicker">04 / SELECTED WORK</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">End-to-end systems spanning recommendation engines, NLP APIs, ETL pipelines, and deep learning apps.</p>
+            </div>
+
+            <!-- Interactive Filter Tabs -->
+            <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+                <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All <span>7</span></button>
+                <button class="filter-btn" data-filter="nlp" role="tab" aria-selected="false">NLP &amp; RecSys <span>4</span></button>
+                <button class="filter-btn" data-filter="mlops" role="tab" aria-selected="false">MLOps &amp; ETL <span>4</span></button>
+                <button class="filter-btn" data-filter="dl" role="tab" aria-selected="false">Deep Learning <span>2</span></button>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Flagship Featured Project -->
+                <article class="project-card featured-card glass-card spotlight-card reveal" data-category="nlp">
+                    <div class="featured-layout">
+                        <div class="featured-main">
+                            <div class="project-card-top">
+                                <span class="featured-badge">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                    Flagship Project • Infosys Springboard
+                                </span>
+                                <span class="project-overline">RecSys • NLP • Streamlit</span>
+                            </div>
+                            <h3 class="project-title">AI-Powered TED Talks Recommendation System</h3>
+                            <p class="project-description">
+                                Personalized recommendation engine over 4,005 TED Talks fusing TF-IDF + cosine similarity Content-Based Filtering with User-Based Collaborative Filtering (20&times;50 simulated interaction matrix) through Min-Max Normalization and 50:50 weighted hybrid scoring. Evaluated with Precision@5 (0.20) and Recall@5 (1.00) and shipped as a responsive Streamlit app.
+                            </p>
+                            <ul class="project-tech">
+                                <li>Python</li>
+                                <li>TF-IDF</li>
+                                <li>Cosine Similarity</li>
+                                <li>Scikit-learn</li>
+                                <li>NLTK</li>
+                                <li>Streamlit Cloud</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://ted-talks-personalized-recommender.streamlit.app/" class="btn primary-btn btn-sm" target="_blank" rel="noopener noreferrer">
+                                    <span>Live Demo</span>
+                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                </a>
+                                <a href="https://github.com/amangupta-pixel/TED-TALK-RECOMMENDATION-SYSTEM/tree/Aman_Gupta" class="btn secondary-btn btn-sm" target="_blank" rel="noopener noreferrer">
+                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                                    <span>Source Code</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="featured-arch" aria-hidden="true">
+                            <div class="arch-label">HYBRID PIPELINE</div>
+                            <div class="arch-flow">
+                                <div class="arch-node">
+                                    <strong>Content-Based</strong>
+                                    <span>TF-IDF (4,005 &times; 10,000)</span>
+                                </div>
+                                <div class="arch-node">
+                                    <strong>Collaborative</strong>
+                                    <span>User-Item Matrix (20 &times; 50)</span>
+                                </div>
+                                <div class="arch-node arch-node-highlight">
+                                    <strong>Min-Max Hybrid (50:50)</strong>
+                                    <span>Precision@5 &bull; Recall@5</span>
+                                </div>
+                                <div class="arch-node arch-node-live">
+                                    <span class="status-dot"></span>
+                                    <strong>Streamlit Cloud UI</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card glass-card spotlight-card reveal" data-category="mlops">
+                    <div class="project-header">
+                        <span class="project-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </span>
+                        <div class="project-card-links">
+                            <a href="https://github.com/amangupta-pixel/networksecurity" target="_blank" rel="noopener noreferrer" aria-label="Network Security GitHub Repository" title="GitHub">
+                                <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <span class="project-overline">ETL • Cybersecurity • AWS</span>
+                    <h3 class="project-title">Network Security System using ETL Pipeline</h3>
+                    <p class="project-description">
+                        End-to-end ETL pipeline processing phishing attack data with Pandas and NumPy into a database for efficient querying. Integrates Logistic Regression and Random Forest models evaluated on accuracy, precision, and recall, deployed on AWS.
+                    </p>
+                    <ul class="project-tech">
+                        <li>Python</li>
+                        <li>Pandas</li>
+                        <li>Scikit-learn</li>
+                        <li>ETL</li>
+                        <li>AWS</li>
                     </ul>
-                </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card glass-card spotlight-card reveal" data-category="nlp mlops">
+                    <div class="project-header">
+                        <span class="project-icon icon-indigo" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                        </span>
+                        <div class="project-card-links">
+                            <a href="https://github.com/amangupta-pixel/Sentiment_Analysis_Using_Word2Vec" target="_blank" rel="noopener noreferrer" aria-label="Kindle Review Sentiment Analysis GitHub Repository" title="GitHub">
+                                <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <span class="project-overline">NLP • Word2Vec • FastAPI</span>
+                    <h3 class="project-title">Kindle Review Sentiment Analysis</h3>
+                    <p class="project-description">
+                        Production-grade ML pipeline with automated MongoDB ingestion, schema validation, and Google's pre-trained 300D Word2Vec embeddings. Benchmarked Random Forest, XGBoost, and SVC via GridSearchCV, serving real-time &amp; batch CSV endpoints with Jinja2, custom exceptions, and centralized logging.
+                    </p>
+                    <ul class="project-tech">
+                        <li>Word2Vec</li>
+                        <li>FastAPI</li>
+                        <li>MongoDB</li>
+                        <li>XGBoost</li>
+                        <li>SVC</li>
+                        <li>Jinja2</li>
+                    </ul>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card glass-card spotlight-card reveal" data-category="nlp mlops">
+                    <div class="project-header">
+                        <span class="project-icon icon-emerald" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                        </span>
+                        <div class="project-card-links">
+                            <a href="https://github.com/amangupta-pixel/Spam-Ham-Classification-Using-Word2Vec" target="_blank" rel="noopener noreferrer" aria-label="SMS Spam Classifier with Word2Vec GitHub Repository" title="GitHub">
+                                <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <span class="project-overline">MLOps • Word2Vec • FastAPI</span>
+                    <h3 class="project-title">SMS Spam Classifier with MLOps Pipeline</h3>
+                    <p class="project-description">
+                        Complete MLOps pipeline from scalable Python/Pandas ETL ingestion into MongoDB to training an SVC on Google News Word2Vec semantic embeddings. Deployed as a production-ready FastAPI REST service supporting both real-time and batch endpoints.
+                    </p>
+                    <ul class="project-tech">
+                        <li>FastAPI</li>
+                        <li>Word2Vec</li>
+                        <li>MongoDB</li>
+                        <li>SVC</li>
+                        <li>MLOps</li>
+                    </ul>
+                </article>
+
+                <!-- Project 5 -->
+                <article class="project-card glass-card spotlight-card reveal" data-category="nlp mlops">
+                    <div class="project-header">
+                        <span class="project-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </span>
+                        <div class="project-card-links">
+                            <a href="https://github.com/amangupta-pixel/Spam-Classification-Service" target="_blank" rel="noopener noreferrer" aria-label="NLP Spam Classification Service GitHub Repository" title="GitHub">
+                                <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <span class="project-overline">NLP • REST API • ETL</span>
+                    <h3 class="project-title">NLP-Powered Spam Classification Service</h3>
+                    <p class="project-description">
+                        Spam/Ham text classifier powered by TF-IDF vectorization and SVC on top of a MongoDB ETL pipeline. Features a versatile FastAPI REST service supporting on-demand model retraining alongside real-time and batch prediction endpoints.
+                    </p>
+                    <ul class="project-tech">
+                        <li>FastAPI</li>
+                        <li>TF-IDF</li>
+                        <li>MongoDB</li>
+                        <li>SVC</li>
+                        <li>NLTK</li>
+                    </ul>
+                </article>
+
+                <!-- Project 6 -->
+                <article class="project-card glass-card spotlight-card reveal" data-category="dl">
+                    <div class="project-header">
+                        <span class="project-icon icon-indigo" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </span>
+                        <div class="project-card-links">
+                            <a href="https://github.com/amangupta-pixel/ANN_Based_Churn_Prediction" target="_blank" rel="noopener noreferrer" aria-label="Customer Churn Prediction GitHub Repository" title="GitHub">
+                                <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <span class="project-overline">Deep Learning • Streamlit</span>
+                    <h3 class="project-title">Customer Churn Prediction with ANN</h3>
+                    <p class="project-description">
+                        End-to-end churn prediction solution powered by an Artificial Neural Network built in TensorFlow/Keras with one-hot/label encoding, feature scaling, and serialized Pickle transformers for consistent real-time inference via Streamlit.
+                    </p>
+                    <ul class="project-tech">
+                        <li>TensorFlow</li>
+                        <li>Keras</li>
+                        <li>ANN</li>
+                        <li>Pickle</li>
+                        <li>Streamlit</li>
+                    </ul>
+                </article>
+
+                <!-- Project 7 -->
+                <article class="project-card glass-card spotlight-card reveal" data-category="dl">
+                    <div class="project-header">
+                        <span class="project-icon icon-emerald" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="2" y1="7" x2="7" y2="7"/><line x1="2" y1="17" x2="7" y2="17"/><line x1="17" y1="17" x2="22" y2="17"/><line x1="17" y1="7" x2="22" y2="7"/></svg>
+                        </span>
+                        <div class="project-card-links">
+                            <a href="https://github.com/amangupta-pixel/Movie_Review_Sentiment_Analysis" target="_blank" rel="noopener noreferrer" aria-label="Movie Review Sentiment Analysis GitHub Repository" title="GitHub">
+                                <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <span class="project-overline">Deep Learning • Sequential NLP</span>
+                    <h3 class="project-title">Movie Review Sentiment Analysis (Simple RNN)</h3>
+                    <p class="project-description">
+                        Binary sentiment classifier trained from scratch on IMDB movie reviews using TensorFlow/Keras with word indexing and sequence padding (<code>pad_sequences</code>). Served through an interactive Streamlit app with real-time probability scoring.
+                    </p>
+                    <ul class="project-tech">
+                        <li>TensorFlow</li>
+                        <li>Keras</li>
+                        <li>Simple RNN</li>
+                        <li>Streamlit</li>
+                    </ul>
+                </article>
+            </div>
+
+            <div class="more-projects reveal">
+                <a href="https://github.com/amangupta-pixel?tab=repositories" class="btn secondary-btn" target="_blank" rel="noopener noreferrer">
+                    <span>View All Repositories on GitHub</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
             </div>
         </section>
 
-        <section id="experience" class="experience section">
-            <h2 class="section-title fade-in">Experience</h2>
-            <div class="timeline">
-                <div class="timeline-item fade-in">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content glass-card">
-                        <h3>AI, ML & Data Science Intern</h3>
-                        <h4 class="company">Lord-Tech Datus Solutions Pvt. Ltd.</h4>
-                        <span class="date">Jan 2025 - May 2025 | Remote</span>
-                        <ul>
-                            <li>Completed diverse machine learning projects including House Price Prediction, Forest-Fire Prediction, and Network Security Systems.</li>
-                            <li>Analyzed various types of data using IBM SPSS & Smart PLS.</li>
-                            <li>Deployed machine learning models to GitHub repositories and AWS cloud platforms.</li>
-                        </ul>
+        <!-- Credentials: Achievements, Education & Certifications -->
+        <section id="credentials" class="section">
+            <div class="section-header reveal">
+                <span class="section-kicker">05 / CREDENTIALS</span>
+                <h2 class="section-title">Achievements, Education &amp; Certifications</h2>
+            </div>
+
+            <!-- Achievements Strip -->
+            <div class="achievements-grid">
+                <div class="achievement-card glass-card spotlight-card reveal">
+                    <div class="achievement-badge-icon badge-cyan" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+                    </div>
+                    <div>
+                        <span class="achievement-stat">95% Score</span>
+                        <h3>Oracle SQL Explorer Badge</h3>
+                        <p>Earned with distinction by demonstrating strong relational querying and SQL fundamentals.</p>
                     </div>
                 </div>
-                <div class="timeline-item fade-in">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content glass-card">
-                        <h3>Python Development Intern</h3>
-                        <h4 class="company">Cognifyz Technologies</h4>
-                        <span class="date">May 2024 - Jun 2024 | Remote</span>
-                        <ul>
-                            <li>Gained hands-on experience in Python programming and key software development methodologies.</li>
-                            <li>Successfully completed multiple Python-focused tasks and mini-projects within specified deadlines.</li>
-                        </ul>
+
+                <div class="achievement-card glass-card spotlight-card reveal">
+                    <div class="achievement-badge-icon badge-indigo" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    </div>
+                    <div>
+                        <span class="achievement-stat">50 Problems</span>
+                        <h3>LeetCode SQL Badge</h3>
+                        <p>Awarded on completing 50 curated SQL practice problems covering joins, windows, and aggregations.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card glass-card spotlight-card reveal">
+                    <div class="achievement-badge-icon badge-emerald" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <div>
+                        <span class="achievement-stat">Microsoft</span>
+                        <h3>Fundamentals of Generative AI</h3>
+                        <p>Recognized for mastering core Generative AI concepts, workflows, and responsible AI practices.</p>
                     </div>
                 </div>
             </div>
-        </section>
 
-        <section id="projects" class="projects section">
-            <h2 class="section-title fade-in">Featured Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card glass-card fade-in">
-                    <div class="project-content">
-                        <span class="project-overline">NLP & MLOps</span>
-                        <h3 class="project-title">End-to-End SMS Spam Classifier</h3>
-                        <p class="project-description">Engineered a complete MLOps pipeline for spam classification using Word2Vec embeddings and SVC. Deployed as a scalable REST API using FastAPI.</p>
-                        <ul class="project-tech">
-                            <li>FastAPI</li>
-                            <li>Word2Vec</li>
-                            <li>MongoDB</li>
-                            <li>SVC</li>
-                        </ul>
-                        <div class="project-links">
-                            <a href="https://github.com/amangupta-pixel/Spam-Ham-Classification-Using-Word2Vec" class="project-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <!-- Education & Certifications Split -->
+            <div class="credentials-split">
+                <div class="glass-card spotlight-card credentials-panel reveal">
+                    <div class="panel-heading">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                        <h3>Education</h3>
+                    </div>
+                    <div class="edu-list">
+                        <div class="edu-item">
+                            <div class="edu-top">
+                                <h4>B.Tech in Electronics</h4>
+                                <span class="edu-date">2021 – 2025</span>
+                            </div>
+                            <p class="edu-school">Madhav Institute of Technology and Science, Gwalior</p>
+                            <span class="score-chip">CGPA: 8.53</span>
+                        </div>
+                        <div class="edu-item">
+                            <div class="edu-top">
+                                <h4>Class XII (CBSE)</h4>
+                                <span class="edu-date">2019 – 2020</span>
+                            </div>
+                            <p class="edu-school">CMA Hr. Sec. School, Satna</p>
+                            <span class="score-chip">Score: 89.8%</span>
+                        </div>
+                        <div class="edu-item">
+                            <div class="edu-top">
+                                <h4>Class X (CBSE)</h4>
+                                <span class="edu-date">2017 – 2018</span>
+                            </div>
+                            <p class="edu-school">CMA Hr. Sec. School, Satna</p>
+                            <span class="score-chip">Score: 66.8%</span>
                         </div>
                     </div>
                 </div>
-                <div class="project-card glass-card fade-in">
-                    <div class="project-content">
-                        <span class="project-overline">Deep Learning</span>
-                        <h3 class="project-title">Customer Churn Prediction</h3>
-                        <p class="project-description">Built and trained an Artificial Neural Network (ANN) using TensorFlow/Keras to predict customer churn. Deployed via an interactive Streamlit web application.</p>
-                        <ul class="project-tech">
-                            <li>TensorFlow</li>
-                            <li>Keras</li>
-                            <li>Streamlit</li>
-                            <li>ANN</li>
-                        </ul>
-                        <div class="project-links">
-                            <a href="https://github.com/amangupta-pixel/ANN_Based_Churn_Prediction" class="project-link" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card glass-card fade-in">
-                    <div class="project-content">
-                        <span class="project-overline">Data Pipeline</span>
-                        <h3 class="project-title">Network Security ETL System</h3>
-                        <p class="project-description">Built an end-to-end ETL pipeline to process phishing data. Integrated an ML model to classify malicious URLs with high accuracy.</p>
-                        <ul class="project-tech">
-                            <li>Python</li>
-                            <li>Pandas</li>
-                            <li>AWS</li>
-                            <li>Machine Learning</li>
-                        </ul>
-                        <div class="project-links">
-                            <a href="https://github.com/amangupta-pixel/networksecurity" class="project-link" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card glass-card fade-in">
-                    <div class="project-content">
-                        <span class="project-overline">Deep Learning</span>
-                        <h3 class="project-title">Movie Review Sentiment Analysis</h3>
-                        <p class="project-description">Developed a text classification pipeline using TensorFlow and a Simple RNN from scratch to analyze IMDB sentiments, served via Streamlit.</p>
-                        <ul class="project-tech">
-                            <li>TensorFlow</li>
-                            <li>RNN</li>
-                            <li>Streamlit</li>
-                        </ul>
-                        <div class="project-links">
-                            <a href="https://github.com/amangupta-pixel/Movie_Review_Sentiment_Analysis" class="project-link" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
 
-        <section id="education" class="experience section">
-            <h2 class="section-title fade-in">Education & Certifications</h2>
-            <div class="timeline">
-                <div class="timeline-item fade-in">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content glass-card">
-                        <h3>B.Tech in Electronics (Score: 8.53 CGPA)</h3>
-                        <h4 class="company">Madhav Institute of Technology and Science</h4>
-                        <span class="date">2021 - 2025 | Gwalior</span>
-                    </div>
-                </div>
-                <div class="timeline-item fade-in">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content glass-card">
-                        <h3>Class XII CBSE (Score: 89.8%)</h3>
-                        <h4 class="company">CMA Hr. Sec. School</h4>
-                        <span class="date">2019 - 2020 | Satna</span>
-                    </div>
-                </div>
-                <div class="timeline-item fade-in">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content glass-card">
-                        <h3>Class X CBSE (Score: 66.8%)</h3>
-                        <h4 class="company">CMA Hr. Sec. School</h4>
-                        <span class="date">2017 - 2018 | Satna</span>
-                    </div>
-                </div>
-                <div class="timeline-item fade-in">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content glass-card">
+                <div class="glass-card spotlight-card credentials-panel reveal">
+                    <div class="panel-heading">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
                         <h3>Certifications</h3>
-                        <h4 class="company">Various Platforms</h4>
-                        <ul>
-                            <li>Career Essentials in Generative AI (Microsoft & LinkedIn)</li>
-                            <li>Data Science Course – Mastering the Fundamentals</li>
-                            <li>Complete Data Science, Machine Learning, DL, NLP Bootcamp (Udemy)</li>
-                        </ul>
+                    </div>
+                    <div class="cert-list">
+                        <div class="cert-item">
+                            <div>
+                                <h4>Complete Data Science, ML, DL &amp; NLP Bootcamp</h4>
+                                <p class="cert-issuer">Udemy</p>
+                            </div>
+                            <span class="edu-date">Mar 2025</span>
+                        </div>
+                        <div class="cert-item">
+                            <div>
+                                <h4>Career Essentials in Data Analysis</h4>
+                                <p class="cert-issuer">Microsoft &amp; LinkedIn</p>
+                            </div>
+                            <span class="edu-date">Jan 2025</span>
+                        </div>
+                        <div class="cert-item">
+                            <div>
+                                <h4>Data Science Course – Mastering the Fundamentals</h4>
+                                <p class="cert-issuer">Data Science Certification</p>
+                            </div>
+                            <span class="edu-date">May 2024</span>
+                        </div>
+                        <div class="cert-item">
+                            <div>
+                                <h4>Career Essentials in Generative AI</h4>
+                                <p class="cert-issuer">Microsoft &amp; LinkedIn</p>
+                            </div>
+                            <span class="edu-date">Jan 2024</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="contact" class="contact section">
-            <h2 class="section-title fade-in">Get In Touch</h2>
-            <div class="contact-content glass-card fade-in">
-                <p>I'm currently looking for new opportunities in AI, ML, and Data Science. Whether you have a question or a potential role, my inbox is always open!</p>
-                <div style="color: var(--text-muted);">
-                    <p>📧 guptaaman89630@gmail.com</p>
-                    <p>📱 +91-9302491059</p>
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="contact-card glass-card spotlight-card reveal">
+                <span class="section-kicker">06 / CONTACT</span>
+                <h2 class="contact-title">Let's build something <span class="gradient-text">impactful</span>.</h2>
+                <p class="contact-subtitle">
+                    I'm actively looking for full-time opportunities and collaborations in AI, Machine Learning, NLP, and Data Science. Reach out — my inbox is always open!
+                </p>
+
+                <div class="contact-actions">
+                    <a href="mailto:guptaaman89630@gmail.com" class="btn primary-btn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+                        <span>Send an Email</span>
+                    </a>
+                    <button type="button" class="btn secondary-btn" id="copyEmailBtn" data-email="guptaaman89630@gmail.com">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                        <span id="copyEmailText">Copy Email</span>
+                    </button>
+                </div>
+
+                <div class="contact-details">
+                    <a href="mailto:guptaaman89630@gmail.com" class="contact-chip">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+                        <span>guptaaman89630@gmail.com</span>
+                    </a>
+                    <a href="tel:+919302491059" class="contact-chip">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        <span>+91-9302491059</span>
+                    </a>
+                    <span class="contact-chip">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span>Satna, Madhya Pradesh, India</span>
+                    </span>
+                    <a href="https://github.com/amangupta-pixel" class="contact-chip" target="_blank" rel="noopener noreferrer">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                        <span>github.com/amangupta-pixel</span>
+                    </a>
                 </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>Designed & Built by <span class="highlight">Aman Gupta</span></p>
+        <div class="footer-content">
+            <p>Designed &amp; Built by <span class="highlight">Aman Gupta</span> &bull; <span id="currentYear">2026</span></p>
+            <a href="#home" class="back-to-top" aria-label="Back to top">
+                <span>Top</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+            </a>
+        </div>
     </footer>
 
     <script src="script.js"></script>
