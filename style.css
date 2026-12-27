@@ -1380,6 +1380,11 @@ nav.scrolled {
     line-height: 1.5;
 }
 
+.achievement-link {
+    margin-top: 0.65rem;
+    font-size: 0.78rem;
+}
+
 /* Education & Certifications Split */
 .credentials-split {
     display: grid;
